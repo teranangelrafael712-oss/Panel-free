@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button android:id="@+id/btnOverlay" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="1. Permiso de superposición" />
+
+        <Button android:id="@+id/btnAccess" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="2. Activar accesibilidad (FF Aim)" />
+
+        <Button android:id="@+id/btnStart" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="3. INICIAR" android:layout_marginTop="12dp"/>
+
+        <Button android:id="@+id/btnStop" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Detener" />
+
+        <TextView android:id="@+id/tvFov" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="FOV: 220" android:paddingTop="20dp"/>
+        <SeekBar android:id="@+id/skFov" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:progress="35"/>
+
+        <TextView android:id="@+id/tvSmooth" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Suavizado: 35" android:paddingTop="16dp"/>
+        <SeekBar android:id="@+id/skSmooth" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="90" android:progress="25"/>
+
+        <TextView android:id="@+id/tvHead" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Altura cabeza (px): 6" android:paddingTop="16dp"/>
+        <SeekBar android:id="@+id/skHead" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="40" android:progress="6"/>
+
+        <TextView android:id="@+id/tvAfk" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Intervalo AFK (ms): 20" android:paddingTop="16dp"/>
+        <SeekBar android:id="@+id/skAfk" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:progress="20"/>
+
+        <Button android:id="@+id/btnTest" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Modo prueba (mira sola)" android:layout_marginTop="16dp"/>
+
+        <Button android:id="@+id/btnAfk" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Modo AFK on/off" />
+
+        <Button android:id="@+id/btnAntenna" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Antena on/off" />
+    </LinearLayout>
+</ScrollView>
